@@ -1,6 +1,9 @@
 # A-missing-middle-ground-in-space-food-design-non-thermal-enzyme-driven-processing-of-dry-grains-fo
 A missing middle ground in space food design: non-thermal, enzyme-driven processing of dry grains for deep space and closed habitats
 
+At the end of the day, I don't have big money, influence, or formal credentials—just a home kitchen and what I can do there. Strict measurements, accurate nutritional profiles, and exact data on how temperature and freeze-thaw cycles perform in practice are way beyond my reach. If folks out there with the right resources, lab equipment, and expertise—research institutions or anyone interested—could test and analyze the real numbers, that would be huge.
+
+
 
 Note on authorship: The core concept, system framing, and physical/biochemical ideas here are my own, developed through kitchen-level observations and systems thinking. I am a Japanese speaker with limited English proficiency and no formal academic or aerospace credentials, so I used AI to assist in translating and structuring this into English for discussion.
 
